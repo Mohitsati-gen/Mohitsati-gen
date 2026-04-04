@@ -131,7 +131,7 @@ const mohit = {
 
 ## 🏆 Competitive Programming
 
-> Actively solving DSA & CP problems since January 2026
+> Actively solving DSA & CP problems
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/)
 [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/)
