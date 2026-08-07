@@ -34,8 +34,7 @@ Fuels On:  ☕ coffee → shipped features
 
 ### 💬 Random Dev Wisdom
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko" width="100%"/>
-
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FFB800,100:000000&height=180&section=header&text=%22Everything%20that%20can%20be%20invented%20has%20been%20invented.%22&fontSize=24&fontColor=FFFFFF&fontAlignY=42&desc=—%20Charles%20Duell%2C%20US%20Patent%20Office%20(1899)&descAlignY=65&descSize=16&descColor=FFB800" width="100%"/>
 </td>
 </tr>
 </table>
