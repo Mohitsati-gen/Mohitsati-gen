@@ -5,14 +5,15 @@
 
 <!-- Typing Animation -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+full-stack+web+apps+%F0%9F%9A%80;MERN+Stack+Developer;2nd+Year+%40+IIIT+Ranchi;Always+learning%2C+always+shipping" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+full-stack+web+apps+%F0%9F%9A%80;MERN+Stack+Developer;2nd+Year+%40+IIIT+Ranchi;Shipped+Finx+AI+-+check+it+out+%F0%9F%91%87;Always+learning%2C+always+shipping" alt="Typing SVG" />
 </a>
 
 <br/>
 
 <!-- Profile Views + Followers -->
-![Profile Views](https://komarev.com/ghpvc/?username=Mohitsati-gen&color=58A6FF&style=flat-square&label=Profile+Views)
-[![GitHub followers](https://img.shields.io/github/followers/Mohitsati-gen?style=flat-square&color=58A6FF&label=Followers)](https://github.com/Mohitsati-gen)
+![Profile Views](https://komarev.com/ghpvc/?username=Mohitsati-gen&color=58A6FF&style=for-the-badge&label=PROFILE+VIEWS)
+[![GitHub followers](https://img.shields.io/github/followers/Mohitsati-gen?style=for-the-badge&color=58A6FF&label=FOLLOWERS)](https://github.com/Mohitsati-gen)
+[![Finx AI Live](https://img.shields.io/badge/Finx%20AI-LIVE%20NOW-brightgreen?style=for-the-badge&logo=vercel&logoColor=white)](https://finxaivercelapp.vercel.app)
 
 </div>
 
@@ -25,7 +26,7 @@ const mohit = {
   name:        "Mohit Sati",
   college:     "IIIT Ranchi — B.Tech CSE (2024–2028)",
   role:        "Full Stack Developer",
-  currentWork: "Building Finx AI — an AI-powered finance manager",
+  currentWork: "Shipped Finx AI — an AI-powered finance manager 🚀",
   learning:    ["DSA", "Competitive Programming", "System Design"],
   askMeAbout:  ["MERN Stack", "REST APIs", "Auth flows", "MongoDB"],
   funFact:     "I turn caffeine into full-stack applications ☕"
@@ -68,6 +69,8 @@ const mohit = {
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 
+---
+
 ## 🚀 Featured Projects
 
 <table>
@@ -75,7 +78,11 @@ const mohit = {
     <td width="50%">
       <h3 align="center">💰 Finx AI</h3>
       <p align="center">
-        <img src="https://img.shields.io/badge/Status-In%20Progress-orange?style=flat-square"/>
+        <img src="https://img.shields.io/badge/Status-Live-success?style=flat-square&logo=vercel"/>
+        <br/>
+        <a href="https://finxaivercelapp.vercel.app">
+          <img src="https://img.shields.io/badge/🔗_Live_Demo-Visit_Now-58A6FF?style=flat-square"/>
+        </a>
       </p>
       <p>
         An AI-powered personal finance manager. Scan receipts with Gemini AI, get smart budget alerts, automated monthly financial reports, and recurring transaction detection.
@@ -91,8 +98,9 @@ const mohit = {
       <h3 align="center">🤫 ConFessIt</h3>
       <p align="center">
         <img src="https://img.shields.io/badge/Status-Live-success?style=flat-square"/>
+        <br/>
         <a href="https://con-fess-it-frontend-z94p.vercel.app">
-          <img src="https://img.shields.io/badge/Live%20Demo-▶-58A6FF?style=flat-square"/>
+          <img src="https://img.shields.io/badge/🔗_Live_Demo-Visit_Now-58A6FF?style=flat-square"/>
         </a>
       </p>
       <p>
@@ -125,6 +133,10 @@ const mohit = {
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mohitsati-gen&theme=tokyonight&hide_border=true" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mohitsati-gen&theme=tokyo-night&hide_border=true" width="95%"/>
 </div>
 
 ---
