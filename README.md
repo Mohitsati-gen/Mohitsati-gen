@@ -139,6 +139,10 @@ const mohit = {
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mohitsati-gen&theme=tokyo-night&hide_border=true" width="95%"/>
 </div>
 
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Mohitsati-gen&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=8" width="95%"/>
+</div>
+
 ---
 
 ## 🏆 Competitive Programming
